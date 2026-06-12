@@ -1,1 +1,2 @@
+mnistcsv/*.csv--everything filter=lfs diff=lfs merge=lfs -text
 mnistcsv/*.csv filter=lfs diff=lfs merge=lfs -text
